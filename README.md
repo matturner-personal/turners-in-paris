@@ -22,7 +22,7 @@ Once you've opened it once, it works offline, which is handy on the metro or abr
 
 ## Updating the plan
 
-Edit `index.html`, then change `VERSION` in `sw.js` (for example to `tip-v3`) so installed copies pick up the change.
+Edit `index.html`, then change `VERSION` in `sw.js` (for example to `tip-v4`) so installed copies pick up the change.
 
 ## Files
 
