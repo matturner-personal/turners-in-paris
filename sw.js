@@ -1,6 +1,6 @@
 // Turners in Paris: offline support.
 // Bump VERSION whenever index.html changes so phones pick up the new plan.
-const VERSION = 'tip-v3';
+const VERSION = 'tip-v4';
 const SHELL = [
   './',
   './index.html',
