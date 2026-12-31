@@ -1,6 +1,6 @@
 // Turners in Paris: offline support.
 // Bump VERSION whenever index.html changes so phones pick up the new plan.
-const VERSION = 'tip-v4';
+const VERSION = 'tip-v5';
 const SHELL = [
   './',
   './index.html',
@@ -19,7 +19,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith('tip-') && k !== VERSION).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
